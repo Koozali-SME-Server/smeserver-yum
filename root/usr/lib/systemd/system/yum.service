@@ -1,0 +1,14 @@
+[Unit]
+Description=Yum db updater for Koozali SME Server
+After=network-pre.target networking.service 
+Conflicts=yum-cron.service
+
+[Service]
+Type=forking
+ExecStartPre=/sbin/e-smith/service-status yum
+ExecStart=/sbin/e-smith/yum_update_dbs
+TimeoutSec=0
+RemainAfterExit=yes
+
+[Install]
+WantedBy=sme-server.target

@@ -1,0 +1,4 @@
+#yum
+if $programname startswith "yum_update_dbs"   then      /var/log/yum/yum-update.log
+& stop
+

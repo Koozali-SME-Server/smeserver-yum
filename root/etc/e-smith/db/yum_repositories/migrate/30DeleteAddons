@@ -1,0 +1,4 @@
+{
+    my $repo = $DB->get('addons');
+    $repo->delete if $repo;
+}

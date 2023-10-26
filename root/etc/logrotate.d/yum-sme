@@ -1,0 +1,15 @@
+/var/log/yum/yum.log {
+    missingok
+    notifempty
+    maxsize 1M
+    yearly
+    create 0600 root root
+}
+/var/log/yum/yum-update.log {
+    missingok
+    notifempty
+    maxsize 1M
+    weekly
+    create 0600 root root
+}
+

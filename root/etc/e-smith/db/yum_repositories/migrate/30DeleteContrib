@@ -1,0 +1,4 @@
+{
+    my $repo = $DB->get('contrib');
+    $repo->delete if $repo;
+}
