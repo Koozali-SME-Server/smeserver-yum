@@ -3,8 +3,8 @@
 %define name smeserver-yum
 Summary: YUM, an rpm updater
 Name: %{name}
-%define version 2.6.2
-%define release 8
+%define version 11.0.0
+%define release 1
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -75,6 +75,9 @@ mkdir -p root/etc/yum.smerepos.d
 
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
+- Update Release and Version to base version and 1st release for SME11 [SME: 12518]
+
 * Fri Mar 15 2024 Jean-Philippe Pialasse <jpp@koozali.org> 2.6.2-8.sme
 - disable brp-python-bytecompile [SME: 12511]
 
